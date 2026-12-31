@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — LexiGlide by NovaTools Labs</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+      line-height: 1.7;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 18px; margin-top: 28px; color: #1d4ed8; }
+    .meta { color: #64748b; font-size: 14px; margin-bottom: 24px; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>LexiGlide Privacy Policy</h1>
+    <div class="meta">Developer: NovaTools Labs · Effective Date: December 31, 2026</div>
+
+    <p><strong>LexiGlide</strong> is designed as a 100% local-first, zero-login browser extension for hover and selection translation with an on-device vocabulary book. We do not operate any backend servers, user accounts, analytics, or advertising trackers.</p>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>LexiGlide uses <code>chrome.storage.local</code> solely to store:</p>
+    <ul>
+      <li>Your extension preferences (target languages, trigger mode, hover shortcut, paused hostnames, and engine selection).</li>
+      <li>Your personal vocabulary book (saved words, translations, optional surrounding sentence context, and timestamps).</li>
+      <li>If you voluntarily configure a Bring-Your-Own-Key (BYOK) AI API, your API endpoint, model name, and API key are stored exclusively on your local machine and never sent to NovaTools Labs.</li>
+    </ul>
+
+    <h2>2. How Translation Text Is Processed</h2>
+    <ul>
+      <li><strong>Chrome On-Device Offline AI (Primary):</strong> When your browser's built-in <code>Translator</code> API language pack is available, translation runs 100% locally on your device with zero network requests.</li>
+      <li><strong>Optional Free Online Fallback:</strong> Only when you explicitly select Online Free mode, or in Auto mode when a local offline language pack is not yet available, the exact text you choose to translate is sent directly from your browser to public translation endpoints (<code>clients5.google.com</code>, <code>translate.googleapis.com</code>, or <code>api.mymemory.translated.net</code>) with <code>credentials: 'omit'</code> (no cookies attached).</li>
+      <li><strong>Optional Custom AI API (BYOK):</strong> Only if you explicitly enable BYOK mode and grant host permission for your chosen endpoint, your selected text is sent directly to the API endpoint you configured.</li>
+    </ul>
+
+    <h2>3. Data We Do NOT Collect</h2>
+    <ul>
+      <li>We do NOT collect browsing history, personally identifiable information, IP addresses, or usage telemetry.</li>
+      <li>We do NOT sell, rent, or share any user data with third parties.</li>
+      <li>We do NOT execute remote code or load external scripts.</li>
+    </ul>
+
+    <h2>4. Deleting Your Data</h2>
+    <p>You can clear your entire saved vocabulary book at any time inside the LexiGlide popup, or remove all locally stored data by uninstalling the extension from Chrome.</p>
+
+    <h2>5. Contact</h2>
+    <p>If you have any questions about this privacy policy, please contact NovaTools Labs via our GitHub page: <a href="https://github.com/kongbaizyc">https://github.com/kongbaizyc</a>.</p>
+  </div>
+</body>
+</html>
